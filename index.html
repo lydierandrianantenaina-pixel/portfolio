@@ -1,165 +1,285 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Portfolio Luxe</title>
-
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@300;400;600&display=swap');
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
-
-body{
-    font-family: 'Montserrat', sans-serif;
-    background:#ffffff;
-    color:#1a1a1a;
-}
-
-/* HEADER LUXE */
-header{
-    text-align:center;
-    padding:100px 20px;
-    background: linear-gradient(135deg,#ffffff,#f8f8f8);
-    border-bottom: 1px solid #d4af37;
-}
-
-header h1{
-    font-family:'Cormorant Garamond', serif;
-    font-size:50px;
-    letter-spacing:2px;
-    color:#b8860b;
-}
-
-header p{
-    margin-top:10px;
-    color:#555;
-    font-size:18px;
-}
-
-.btn{
-    display:inline-block;
-    margin-top:25px;
-    padding:12px 25px;
-    border:1px solid #b8860b;
-    color:#b8860b;
-    text-decoration:none;
-    border-radius:30px;
-    transition:0.3s;
-}
-
-.btn:hover{
-    background:#b8860b;
-    color:white;
-}
-
-/* SECTIONS */
-section{
-    max-width:900px;
-    margin:60px auto;
-    padding:0 20px;
-}
-
-h2{
-    font-family:'Cormorant Garamond', serif;
-    font-size:30px;
-    color:#b8860b;
-    margin-bottom:15px;
-    border-left:4px solid #b8860b;
-    padding-left:10px;
-}
-
-/* CARDS */
-.card{
-    background:#fff;
-    border:1px solid #eee;
-    padding:20px;
-    margin-bottom:15px;
-    border-radius:10px;
-    box-shadow:0 5px 20px rgba(0,0,0,0.05);
-    transition:0.3s;
-}
-
-.card:hover{
-    transform:translateY(-5px);
-    border-color:#d4af37;
-}
-
-/* SKILLS */
-.skills span{
-    display:inline-block;
-    border:1px solid #d4af37;
-    color:#b8860b;
-    padding:8px 15px;
-    margin:5px;
-    border-radius:20px;
-    font-size:14px;
-}
-
-/* FOOTER */
-footer{
-    text-align:center;
-    padding:40px;
-    color:#888;
-    border-top:1px solid #eee;
-    margin-top:50px;
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Larissa R. — Développeuse Web Frontend</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<header>
-    <h1>Ton Nom</h1>
-    <p>Développeur Web Débutant | Design & Création Web</p>
-    <a href="#projects" class="btn">Voir mes projets</a>
-</header>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">Portfolio<span>.</span></div>
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Parcours</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
 
-<section>
-    <h2>À propos de moi</h2>
-    <div class="card">
-        Je suis passionné(e) par le développement web et le design moderne.  
-        Je crée des sites élégants, minimalistes et professionnels.
+  <!-- HERO -->
+  <section id="home" class="hero-container">
+    <div class="hero-grid">
+
+      <div class="hero-text">
+        <p class="hero-greeting">Hello, It's Me</p>
+        <h1 class="hero-name">Larissa Randrianantenaina</h1>
+        <p class="hero-role">
+          And I'm a <span class="typed-text" id="typed"></span>
+        </p>
+        <p class="hero-desc">
+          Étudiante en <strong>Licence Informatique</strong> et développeuse passionnée par le web. Je crée des interfaces modernes, performantes et mémorables — du design au code propre.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Voir mes projets</a>
+          <a href="#contact" class="btn btn-secondary">Me contacter</a>
+        </div>
+        <div class="social-links">
+          <a href="#" class="social-link" title="Facebook">f</a>
+          <a href="#" class="social-link" title="GitHub">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.11.82-.26.82-.58v-2.03c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.21.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+          <a href="#" class="social-link" title="LinkedIn">in</a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper">
+        <div class="photo-ring-outer">
+          <div class="profile-circle">
+            <img src="./images/photo-larissa.jpg" alt="Larissa Randrianantenaina" class="profile-img">
+          </div>
+        </div>
+        <div class="status-badge">
+          <span class="status-dot"></span>
+          Open to work
+        </div>
+      </div>
+
     </div>
-</section>
+  </section>
 
-<section>
-    <h2>Compétences</h2>
-    <div class="skills">
-        <span>HTML</span>
-        <span>CSS</span>
-        <span>JavaScript</span>
-        <span>Python</span>
-        <span>GitHub</span>
+  <main class="main-content">
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="reveal">
+        <span class="section-label">— À propos</span>
+        <h2 class="section-title">Qui suis-je <span>?</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal rd1">
+          <p>
+            Actuellement en première année de <strong>Licence Informatique</strong>, je combine la rigueur académique avec un apprentissage intensif du développement web moderne.
+          </p>
+          <p>
+            Mon objectif : créer des interfaces <strong>belles, rapides et accessibles</strong>. Je pense design avant de coder, et je code proprement après avoir pensé design.
+          </p>
+          <p>
+            Passionnée, curieuse, et toujours prête à relever de nouveaux défis techniques.
+          </p>
+        </div>
+        <div class="about-cards reveal rd2">
+          <div class="about-card">
+            <span class="ac-icon"></span>
+            <h4>Focus</h4>
+            <p>Interfaces utilisateur modernes et performantes</p>
+          </div>
+          <div class="about-card">
+            <span class="ac-icon"></span>
+            <h4>Formation</h4>
+            <p>Licence 1 Informatique, Faculté des Sciences</p>
+          </div>
+          <div class="about-card">
+            <span class="ac-icon"></span>
+            <h4>Approche</h4>
+            <p>Clean code, design-first, performance-obsessed</p>
+          </div>
+          <div class="about-card">
+            <span class="ac-icon"></span>
+            <h4>Objectif</h4>
+            <p>Stage / Alternance 2026 — prête dès maintenant</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="reveal">
+        <span class="section-label">— Stack Technique</span>
+        <h2 class="section-title">Mes <span>compétences</span></h2>
+      </div>
+      <div class="skills-wrapper">
+        <div class="skill-box reveal rd1">
+          <span class="sb-icon"></span>
+          <h3>Frontend Development</h3>
+          <div class="tag-list">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">JavaScript ES6+</span>
+            <span class="tag">Responsive Design</span>
+            <span class="tag">CSS Grid</span>
+          </div>
+        </div>
+        <div class="skill-box reveal rd2">
+          <span class="sb-icon"></span>
+          <h3>Outils & Workflow</h3>
+          <div class="tag-list">
+            <span class="tag">Git & GitHub</span>
+            <span class="tag">VS Code</span>
+            <span class="tag">Linux Terminal</span>
+            <span class="tag">Figma</span>
+          </div>
+        </div>
+        <div class="skill-box reveal rd3">
+          <span class="sb-icon"></span>
+          <h3>En apprentissage</h3>
+          <div class="tag-list">
+            <span class="tag">React.js</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">TypeScript</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARCOURS -->
+    <section id="experience" class="section">
+      <div class="reveal">
+        <span class="section-label">— Parcours</span>
+        <h2 class="section-title">Ma <span>trajectoire</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="tl-item reveal">
+          <div class="tl-date">2025 — Présent</div>
+          <h3>Licence 1 Informatique</h3>
+          <span class="tl-institution">Faculté des Sciences</span>
+          <p>Algorithmique, structures de données, logique de programmation et mathématiques discrètes. Bases solides pour bâtir une vraie expertise technique.</p>
+        </div>
+        <div class="tl-item reveal rd1">
+          <div class="tl-date">Formation continue</div>
+          <h3>Développement Web Frontend</h3>
+          <span class="tl-institution">Mentorat & Plateformes en ligne</span>
+          <p>Apprentissage intensif des architectures modernes, clean code, design systems et bonnes pratiques UX/UI à travers des projets concrets.</p>
+        </div>
+        <div class="tl-item reveal rd2">
+          <div class="tl-date">2024</div>
+          <h3>Baccalauréat Scientifique</h3>
+          <span class="tl-institution">Lycée</span>
+          <p>Obtention du baccalauréat avec mention — bases solides en mathématiques et raisonnement logique.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="reveal">
+        <span class="section-label">— Projets</span>
+        <h2 class="section-title">Travaux <span>sélectionnés</span></h2>
+      </div>
+      <div class="projects-grid">
+        <a href="#" class="proj-card reveal">
+          <div class="proj-top">
+            <span class="proj-num">Projet 01</span>
+            <span class="proj-link">GitHub ↗</span>
+          </div>
+          <h3>Portfolio Universitaire</h3>
+          <p>Vitrine numérique personnelle en HTML/CSS pur — architecture sémantique, optimisation SEO et responsive design. Focus sur performance et accessibilité.</p>
+          <div class="proj-tags">
+            <span>Semantic HTML</span>
+            <span>CSS Grid</span>
+            <span>SEO</span>
+          </div>
+        </a>
+        <a href="#" class="proj-card reveal rd1">
+          <div class="proj-top">
+            <span class="proj-num">Projet 02</span>
+            <span class="proj-link">GitHub ↗</span>
+          </div>
+          <h3>Hôtel Booking Interface</h3>
+          <p>Interface de réservation hôtelière haut de gamme axée sur l'expérience utilisateur. Architecture CSS avancée avec variables et animations fluides.</p>
+          <div class="proj-tags">
+            <span>UI Design</span>
+            <span>CSS Variables</span>
+            <span>Animations</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="reveal">
+        <span class="section-label">— Contact</span>
+        <h2 class="section-title">Travaillons <span>ensemble</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-left reveal">
+          <h3>Démarrons un projet</h3>
+          <p>Une proposition de stage, une question, ou une idée à partager ? Je suis disponible et enthousiaste à l'idée d'échanger avec vous.</p>
+          <div class="contact-items">
+            <a href="mailto:larissa@example.com" class="contact-item">
+              <span class="ci-icon">✉️</span>
+              <div>
+                <span class="ci-label">Email</span>
+                <span class="ci-val">larissa@example.com</span>
+              </div>
+            </a>
+            <a href="https://github.com" target="_blank" class="contact-item">
+              <span class="ci-icon">💻</span>
+              <div>
+                <span class="ci-label">GitHub</span>
+                <span class="ci-val">github.com/larissa</span>
+              </div>
+            </a>
+            <a href="https://linkedin.com" target="_blank" class="contact-item">
+              <span class="ci-icon">🔗</span>
+              <div>
+                <span class="ci-label">LinkedIn</span>
+                <span class="ci-val">linkedin.com/in/larissa</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <form class="pro-form reveal rd2">
+          <div class="form-row2">
+            <div class="form-group">
+              <label for="fname">Nom</label>
+              <input id="fname" type="text" placeholder="Votre nom" required>
+            </div>
+            <div class="form-group">
+              <label for="femail">Email</label>
+              <input id="femail" type="email" placeholder="votre@email.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="fobj">Objet</label>
+            <input id="fobj" type="text" placeholder="Proposition de stage, question...">
+          </div>
+          <div class="form-group">
+            <label for="fmsg">Message</label>
+            <textarea id="fmsg" rows="5" placeholder="Dites-moi tout..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Envoyer le message →</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Larissa Randrianantenaina — Tous droits réservés.</p>
+    <div class="footer-links">
+      <a href="#home">Haut de page</a>
+      <a href="mailto:larissa@example.com">Email</a>
+      <a href="https://github.com" target="_blank">GitHub</a>
     </div>
-</section>
+  </footer>
 
-<section id="projects">
-    <h2>Mes Projets</h2>
-
-    <div class="card">
-        <h3>Portfolio personnel</h3>
-        <p>Site web luxe pour présenter mes compétences.</p>
-    </div>
-
-    <div class="card">
-        <h3>Système de réservation d’hôtel</h3>
-        <p>Interface moderne avec design luxe blanc & or.</p>
-    </div>
-
-    <div class="card">
-        <h3>Calculatrice web</h3>
-        <p>Application simple pour opérations mathématiques.</p>
-    </div>
-</section>
-
-<footer>
-    © 2026 - Portfolio Luxe | Tous droits réservés
-</footer>
-
+  <script src="script.js"></script>
 </body>
 </html>
