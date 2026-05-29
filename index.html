@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Luxe</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@300;400;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: 'Montserrat', sans-serif;
+    background:#ffffff;
+    color:#1a1a1a;
+}
+
+/* HEADER LUXE */
+header{
+    text-align:center;
+    padding:100px 20px;
+    background: linear-gradient(135deg,#ffffff,#f8f8f8);
+    border-bottom: 1px solid #d4af37;
+}
+
+header h1{
+    font-family:'Cormorant Garamond', serif;
+    font-size:50px;
+    letter-spacing:2px;
+    color:#b8860b;
+}
+
+header p{
+    margin-top:10px;
+    color:#555;
+    font-size:18px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 25px;
+    border:1px solid #b8860b;
+    color:#b8860b;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#b8860b;
+    color:white;
+}
+
+/* SECTIONS */
+section{
+    max-width:900px;
+    margin:60px auto;
+    padding:0 20px;
+}
+
+h2{
+    font-family:'Cormorant Garamond', serif;
+    font-size:30px;
+    color:#b8860b;
+    margin-bottom:15px;
+    border-left:4px solid #b8860b;
+    padding-left:10px;
+}
+
+/* CARDS */
+.card{
+    background:#fff;
+    border:1px solid #eee;
+    padding:20px;
+    margin-bottom:15px;
+    border-radius:10px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.05);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    border-color:#d4af37;
+}
+
+/* SKILLS */
+.skills span{
+    display:inline-block;
+    border:1px solid #d4af37;
+    color:#b8860b;
+    padding:8px 15px;
+    margin:5px;
+    border-radius:20px;
+    font-size:14px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:40px;
+    color:#888;
+    border-top:1px solid #eee;
+    margin-top:50px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Ton Nom</h1>
+    <p>Développeur Web Débutant | Design & Création Web</p>
+    <a href="#projects" class="btn">Voir mes projets</a>
+</header>
+
+<section>
+    <h2>À propos de moi</h2>
+    <div class="card">
+        Je suis passionné(e) par le développement web et le design moderne.  
+        Je crée des sites élégants, minimalistes et professionnels.
+    </div>
+</section>
+
+<section>
+    <h2>Compétences</h2>
+    <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Python</span>
+        <span>GitHub</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Mes Projets</h2>
+
+    <div class="card">
+        <h3>Portfolio personnel</h3>
+        <p>Site web luxe pour présenter mes compétences.</p>
+    </div>
+
+    <div class="card">
+        <h3>Système de réservation d’hôtel</h3>
+        <p>Interface moderne avec design luxe blanc & or.</p>
+    </div>
+
+    <div class="card">
+        <h3>Calculatrice web</h3>
+        <p>Application simple pour opérations mathématiques.</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 - Portfolio Luxe | Tous droits réservés
+</footer>
+
+</body>
+</html>
